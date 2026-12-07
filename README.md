@@ -28,7 +28,7 @@ A desktop app that takes a photo by itself when you hold a smile or a V sign for
 
 ## Find me
 
-- Portfolio: https://youssef-portfolio-aip.pages.dev
+- Portfolio: https://youssefm.pages.dev
 - LinkedIn: https://www.linkedin.com/in/youssef-muslim-208934294/
 - Email: mslm.fr.wrk@gmail.com
 
